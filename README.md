@@ -1,4 +1,5 @@
 # basic
 This is my first repositoty.
 <br>
-Author - Vivek yadav
+Author - Vivek Yadav
+
